@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- TODO: add your last name in both lines below -->
+  <title>Noga [LAST NAME] · Background Artist</title>
+  <meta name="description" content="Background art and visual development portfolio of Noga [LAST NAME], animation student at Sapir College.">
+
+  <!-- Fonts from Google: Caveat (handwritten) and Nunito (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Top bar: name + menu ===== -->
+  <header class="top-bar column">
+    <a class="site-name" href="index.html">Noga [LAST NAME]</a>
+    <nav class="menu">
+      <a href="index.html" class="current">Work</a>
+      <a href="about.html">About &amp; Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== All artworks, strongest first =====
+       To add a piece: copy one <figure> block and change the details.
+       class="artwork full" = full width,  class="artwork half" = half of a pair.
+       The first two images load straight away; the rest use loading="lazy". -->
+  <main class="gallery column">
+
+    <!-- 1. Strongest piece (full width) -->
+    <figure class="artwork full">
+      <img src="images/artwork-1.jpg" width="2400" height="1350"
+           alt="[Describe the image]">
+      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
+    </figure>
+
+    <!-- 2. Full width -->
+    <figure class="artwork full">
+      <img src="images/artwork-2.jpg" width="2400" height="1350"
+           alt="[Describe the image]">
+      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
+    </figure>
+
+    <!-- 3. Full width -->
+    <figure class="artwork full">
+      <img src="images/artwork-3.jpg" width="2400" height="1350" loading="lazy"
+           alt="[Describe the image]">
+      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
+    </figure>
+
+    <!-- 4 + 5. A pair (half width each) -->
+    <figure class="artwork half">
+      <img src="images/artwork-4.jpg" width="1600" height="900" loading="lazy"
+           alt="[Describe the image]">
+      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
+    </figure>
+
+    <figure class="artwork half">
+      <img src="images/artwork-5.jpg" width="1600" height="900" loading="lazy"
+           alt="[Describe the image]">
+      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
+    </figure>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer column">
+    <a class="say-hello" href="about.html">say hello →</a>
+    <nav class="socials">
+      <a href="#" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" target="_blank" rel="noopener">ArtStation</a>
+      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#" target="_blank" rel="noopener">Showreel</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
