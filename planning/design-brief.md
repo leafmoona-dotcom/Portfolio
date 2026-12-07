@@ -28,15 +28,16 @@ No accent colour. All the colour comes from the art.
 - **Content column:** centred, about **78% of the screen width**, with a **maximum of ~1100px**. Show cream "paper" margins on both sides. Images must not fill the whole screen width.
 - **Footer:** a handwritten `say hello →` link to the About page, plus small links to my socials.
 
-## Home page (`index.html`) — mixed sizes with captions
-1. **Hero pieces:** the first 2–3 artworks (my strongest) span the full column width, one after another.
-2. **Then pairs:** the remaining works sit two side by side.
-3. A wide piece can break back to full width anywhere in the list. `content.md` marks it as `size: full`.
-4. **Caption under every image**, on one line:
+## Home page (`index.html`) — grouped by project, mixed sizes with captions
+1. **Projects:** works are grouped by project. Each group starts with the project name as a handwritten title (Caveat, about 38px). Hebrew titles use a different font, because Caveat has no Hebrew letters.
+2. **Inside each project:** the first image spans the full column width, then the rest sit two side by side.
+3. A wide piece can break back to full width anywhere in the list. `content.md` marks it as `full`.
+4. **Before/after slider (Cookie Heist):** the 3D layout and the painted background sit on top of each other, with a draggable white divider, a round ↔ handle, and small "3D layout" / "painted" labels.
+5. **Caption under every image**, on one line:
    **Title** · *project / context · software · year*
    The title is ink and bold. The rest is secondary colour and italic. Small text (about 14px).
-5. Spacing: generous gaps between artworks, so each one breathes.
-6. **On phones:** everything becomes one column, and pairs stack.
+6. Spacing: generous gaps between artworks, so each one breathes.
+7. **On phones:** everything becomes one column, and pairs stack.
 
 No big intro text above the art. A recruiter should see a background within one second.
 

@@ -9,21 +9,29 @@ Anything marked **[FILL IN]** still needs Noga's input. Claude Code: don't inven
 - **Menu labels:** `Work` · `About & Contact`
 
 ## Home page — artwork list
-Put the strongest piece first. Use `size: full` for a full-width piece and `size: half` for half of a pair.
-Caption format: **Title** · project / context · software · year
+Artworks are grouped by project, in this order. Each project has a handwritten title.
+The project name **מרדף לא ידוע stays in Hebrew**; everything else on the site is English.
+Caption format: **Title** · context · software · year. Use `full` for full width and `half` for half of a pair.
 
-| # | File (in /images/) | Title | Project / context | Software | Year | Size | Alt text (describe the image) |
-|---|---|---|---|---|---|---|---|
-| 1 | [FILL IN].jpg | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | full | [FILL IN] |
-| 2 | [FILL IN].jpg | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | full | [FILL IN] |
-| 3 | [FILL IN].jpg | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | full | [FILL IN] |
-| 4 | [FILL IN].jpg | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | half | [FILL IN] |
-| 5 | [FILL IN].jpg | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | half | [FILL IN] |
-
-*(Add more rows as needed. Half-size pieces work best in pairs, so use an even number in a row.)*
-
-**Example row:**
-`1 | harbour-at-dusk.jpg | Harbour at Dusk | Student film "Tide" | Photoshop | 2026 | full | A quiet harbour at sunset, boats in warm orange light`
+| # | Project | File (in /images/) | Size | Title | Context | Software | Year | Alt text (draft, Noga to check) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Game Art | gameart-stone-doors.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Tall carved stone doors with glowing blue gems, framed by two ornate pillars |
+| 2 | מרדף לא ידוע | merdaf-workshop.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A dim, cluttered workshop with a tool wall, a desk lamp and an old fridge covered in notes |
+| 3 | מרדף לא ידוע | merdaf-doorway.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A dark storage room seen past a half-open door, lit by a single fluorescent tube |
+| 4 | מרדף לא ידוע | merdaf-workbench.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A shadowy corner of the workshop with a fridge covered in notes and a ladder |
+| 5 | The Cookie Heist | cookie-heist-before.jpg + cookie-heist-after.jpg | full (before/after slider) | [FILL IN] | 3D layout → painted background | [FILL IN] | [FILL IN] | Grey 3D layout / painted living room on Christmas night |
+| 6 | The Cookie Heist | cookie-heist-squirrel.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A round squirrel pushing a giant cookie across a warm, lamp-lit living room |
+| 7 | The Cookie Heist | cookie-heist-tree.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Close view of presents under the Christmas tree beside the fireplace |
+| 8 | The Cookie Heist | cookie-heist-night.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A snowy village at night in deep blues, with warm orange light in the windows |
+| 9 | Salty Water | salty-water-road.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A winding road over red hills down to a pale sea, with power lines in the foreground |
+| 10 | Salty Water | salty-water-rocks.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Tall pale rock pillars rising around a clearing under a red ridge |
+| 11 | Salty Water | salty-water-plain.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Stacked rock formations across a pale plain, with red mountains behind |
+| 12 | Salty Water | salty-water-coast.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A road curving through red hills toward a forested coast |
+| 13 | Child-like | child-like-meadow.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A sunny green hilltop where a girl sits beside two mushroom friends and a small campfire |
+| 14 | Sketches | sketch-forest-path.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Greyscale sketch of twisted trees framing a pale clearing |
+| 15 | Sketches | sketch-looking-up.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Greyscale sketch of a girl looking up at light bursting through the treetops |
+| 16 | Sketches | sketch-chase.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Greyscale sketch of a small figure running from a large creature through a dark forest |
+| 17 | Sketches | sketch-underwater.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Greyscale sketch of an underwater scene with bubbles and light filtering down |
 
 ## About & Contact page
 
@@ -49,7 +57,12 @@ Sapir College, B.A. Cinema, specialisation in Animation, 2022–2027
 ## Footer (both pages)
 `say hello →` (links to About & Contact) · Instagram · ArtStation · LinkedIn · Showreel
 
+## Decided
+- Site language: **English only** (except the project title מרדף לא ידוע).
+- Deadline: **14 December 2026**, submitted to teachers as a link.
+- The 3D Cookie Heist video goes on YouTube; its link goes on the site later.
+
 ## Open questions
-- Site language: English only, or also Hebrew?
 - Add a small photo or self-portrait sketch on the About page?
-- Add a downloadable CV (PDF)?
+- CV as a downloadable PDF: probably required by teachers. Noga to confirm and prepare.
+- Font for the Hebrew project title: Amatic SC, Karantina, or plain system font?

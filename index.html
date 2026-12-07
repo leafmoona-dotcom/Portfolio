@@ -26,45 +26,151 @@
     </nav>
   </header>
 
-  <!-- ===== All artworks, strongest first =====
-       To add a piece: copy one <figure> block and change the details.
+  <!-- ===== All artworks, grouped by project =====
+       Each project = a <section> with a handwritten title, then its images.
        class="artwork full" = full width,  class="artwork half" = half of a pair.
-       The first two images load straight away; the rest use loading="lazy". -->
-  <main class="gallery column">
+       Only the first two images load straight away; the rest use loading="lazy". -->
+  <main class="column">
 
-    <!-- 1. Strongest piece (full width) -->
-    <figure class="artwork full">
-      <img src="images/artwork-1.jpg" width="2400" height="1350"
-           alt="[Describe the image]">
-      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
-    </figure>
+    <!-- ========== 1. Game Art ========== -->
+    <section class="project">
+      <h2 class="project-title">Game Art</h2>
+      <div class="gallery">
+        <figure class="artwork full">
+          <img src="images/gameart-stone-doors.jpg" width="1079" height="622"
+               alt="Tall carved stone doors with glowing blue gems, framed by two ornate pillars">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+      </div>
+    </section>
 
-    <!-- 2. Full width -->
-    <figure class="artwork full">
-      <img src="images/artwork-2.jpg" width="2400" height="1350"
-           alt="[Describe the image]">
-      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
-    </figure>
+    <!-- ========== 2. מרדף לא ידוע ========== -->
+    <section class="project">
+      <h2 class="project-title" lang="he">מרדף לא ידוע</h2>
+      <div class="gallery">
+        <figure class="artwork full">
+          <img src="images/merdaf-workshop.jpg" width="1920" height="1080"
+               alt="A dim, cluttered workshop with a tool wall, a desk lamp and an old fridge covered in notes">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/merdaf-doorway.jpg" width="1600" height="900" loading="lazy"
+               alt="A dark storage room seen past a half-open door, lit by a single fluorescent tube">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/merdaf-workbench.jpg" width="1600" height="900" loading="lazy"
+               alt="A shadowy corner of the workshop with a fridge covered in notes and a ladder">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+      </div>
+    </section>
 
-    <!-- 3. Full width -->
-    <figure class="artwork full">
-      <img src="images/artwork-3.jpg" width="2400" height="1350" loading="lazy"
-           alt="[Describe the image]">
-      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
-    </figure>
+    <!-- ========== 3. The Cookie Heist ========== -->
+    <section class="project">
+      <h2 class="project-title">The Cookie Heist</h2>
+      <div class="gallery">
 
-    <!-- 4 + 5. A pair (half width each) -->
-    <figure class="artwork half">
-      <img src="images/artwork-4.jpg" width="1600" height="900" loading="lazy"
-           alt="[Describe the image]">
-      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
-    </figure>
+        <!-- Before / after slider: drag the divider to compare the 3D layout with the painting.
+             "--pos" is where the divider starts (50% = the middle). -->
+        <figure class="artwork full">
+          <div class="compare" style="--pos: 50%">
+            <img src="images/cookie-heist-after.jpg" width="2381" height="1080" loading="lazy"
+                 alt="Painted living room on Christmas night: a decorated tree, glowing fireplace, armchair and presents">
+            <img class="compare-before" src="images/cookie-heist-before.jpg" width="2381" height="1080" loading="lazy"
+                 alt="The same living room as an untextured grey 3D layout">
+            <span class="compare-label compare-label-before" aria-hidden="true">3D layout</span>
+            <span class="compare-label compare-label-after" aria-hidden="true">painted</span>
+            <span class="compare-line" aria-hidden="true"></span>
+            <input class="compare-slider" type="range" min="0" max="100" value="50"
+                   aria-label="Drag to compare the 3D layout with the final painting">
+          </div>
+          <figcaption><strong>[Title]</strong> · 3D layout → painted background · [software] · [year]</figcaption>
+        </figure>
 
-    <figure class="artwork half">
-      <img src="images/artwork-5.jpg" width="1600" height="900" loading="lazy"
-           alt="[Describe the image]">
-      <figcaption><strong>[Title]</strong> · [project / context] · [software] · [year]</figcaption>
-    </figure>
+        <figure class="artwork full">
+          <img src="images/cookie-heist-squirrel.jpg" width="2400" height="1194" loading="lazy"
+               alt="A round squirrel pushing a giant cookie across a warm, lamp-lit living room">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/cookie-heist-tree.jpg" width="1600" height="902" loading="lazy"
+               alt="Close view of presents under the Christmas tree beside the fireplace">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/cookie-heist-night.jpg" width="1600" height="900" loading="lazy"
+               alt="A snowy village at night in deep blues, with warm orange light in the windows">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== 4. Salty Water ========== -->
+    <section class="project">
+      <h2 class="project-title">Salty Water</h2>
+      <div class="gallery">
+        <figure class="artwork full">
+          <img src="images/salty-water-road.jpg" width="2400" height="1285" loading="lazy"
+               alt="A winding road over red hills down to a pale sea, with power lines in the foreground">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/salty-water-rocks.jpg" width="1600" height="857" loading="lazy"
+               alt="Tall pale rock pillars rising around a clearing under a red ridge">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/salty-water-plain.jpg" width="1600" height="857" loading="lazy"
+               alt="Stacked rock formations across a pale plain, with red mountains behind">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork full">
+          <img src="images/salty-water-coast.jpg" width="2400" height="1285" loading="lazy"
+               alt="A road curving through red hills toward a forested coast">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== 5. Child-like ========== -->
+    <section class="project">
+      <h2 class="project-title">Child-like</h2>
+      <div class="gallery">
+        <figure class="artwork full">
+          <img src="images/child-like-meadow.jpg" width="2400" height="1350" loading="lazy"
+               alt="A sunny green hilltop where a girl sits beside two mushroom friends and a small campfire">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== 6. Sketches ========== -->
+    <section class="project">
+      <h2 class="project-title">Sketches</h2>
+      <div class="gallery">
+        <figure class="artwork half">
+          <img src="images/sketch-forest-path.jpg" width="1600" height="900" loading="lazy"
+               alt="Greyscale sketch of twisted trees framing a pale clearing">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/sketch-looking-up.jpg" width="1600" height="900" loading="lazy"
+               alt="Greyscale sketch of a girl looking up at light bursting through the treetops">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/sketch-chase.jpg" width="1600" height="900" loading="lazy"
+               alt="Greyscale sketch of a small figure running from a large creature through a dark forest">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+        <figure class="artwork half">
+          <img src="images/sketch-underwater.jpg" width="1600" height="900" loading="lazy"
+               alt="Greyscale sketch of an underwater scene with bubbles and light filtering down">
+          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+        </figure>
+      </div>
+    </section>
 
   </main>
 
@@ -78,6 +184,17 @@
       <a href="#" target="_blank" rel="noopener">Showreel</a>
     </nav>
   </footer>
+
+  <!-- ===== Before/after slider =====
+       The only JavaScript on the site: it moves the divider when you drag the slider. -->
+  <script>
+    document.querySelectorAll('.compare').forEach(function (box) {
+      var slider = box.querySelector('.compare-slider');
+      slider.addEventListener('input', function () {
+        box.style.setProperty('--pos', slider.value + '%');
+      });
+    });
+  </script>
 
 </body>
 </html>
