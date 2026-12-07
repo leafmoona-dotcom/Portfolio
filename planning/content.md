@@ -3,30 +3,31 @@
 Anything marked **[FILL IN]** still needs Noga's input. Claude Code: don't invent these. Ask instead.
 
 ## Site basics
-- **Name shown on the site:** Noga [FILL IN last name]
-- **Browser tab title:** Noga [FILL IN] · Background Artist
-- **Short description (shown in Google results):** Background art and visual development portfolio of Noga [FILL IN], animation student at Sapir College.
+- **Name shown on the site:** Noga Cohen
+- **Browser tab title:** Noga Cohen · Background Artist
+- **Short description (shown in Google results):** Background art and visual development portfolio of Noga Cohen, animation student at Sapir College.
 - **Menu labels:** `Work` · `About & Contact`
 
 ## Home page — artwork list
 Artworks are grouped by project, in this order. Each project has a handwritten title.
 The project name **מרדף לא ידוע stays in Hebrew**; everything else on the site is English.
-Caption format: **Title** · context · software · year. Use `full` for full width and `half` for half of a pair.
+Caption format: **Title** · context · software · year. Projects with several images are one arrow box with **one shared caption** (decided 7 Dec 2026), so the Title/Context/Software/Year of the first image in a box applies to the whole box; the other rows in the box can be left as "same as above".
+**מרדף לא ידוע caption:** **Background for the short film מרדף לא ידוע** · Procreate · 2026
 
 | # | Project | File (in /images/) | Size | Title | Context | Software | Year | Alt text (draft, Noga to check) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Game Art | gameart-stone-doors.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Tall carved stone doors with glowing blue gems, framed by two ornate pillars |
+| 1 | Game Art | gameart-stone-doors.jpg | full | astrokensis | Background for a game | Procreate | 2026 | Tall carved stone doors with glowing blue gems, framed by two ornate pillars |
 | 2 | מרדף לא ידוע | merdaf-workshop.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A dim, cluttered workshop with a tool wall, a desk lamp and an old fridge covered in notes |
 | 3 | מרדף לא ידוע | merdaf-doorway.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A dark storage room seen past a half-open door, lit by a single fluorescent tube |
 | 4 | מרדף לא ידוע | merdaf-workbench.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A shadowy corner of the workshop with a fridge covered in notes and a ladder |
-| 5 | The Cookie Heist | cookie-heist-before.jpg + cookie-heist-after.jpg | full (before/after slider) | [FILL IN] | 3D layout → painted background | [FILL IN] | [FILL IN] | Grey 3D layout / painted living room on Christmas night |
-| 6 | The Cookie Heist | cookie-heist-squirrel.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A round squirrel pushing a giant cookie across a warm, lamp-lit living room |
-| 7 | The Cookie Heist | cookie-heist-tree.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Close view of presents under the Christmas tree beside the fireplace |
-| 8 | The Cookie Heist | cookie-heist-night.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A snowy village at night in deep blues, with warm orange light in the windows |
-| 9 | Salty Water | salty-water-road.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A winding road over red hills down to a pale sea, with power lines in the foreground |
-| 10 | Salty Water | salty-water-rocks.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Tall pale rock pillars rising around a clearing under a red ridge |
-| 11 | Salty Water | salty-water-plain.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Stacked rock formations across a pale plain, with red mountains behind |
-| 12 | Salty Water | salty-water-coast.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A road curving through red hills toward a forested coast |
+| 5 | The Cookie Heist | cookie-heist-before.jpg + cookie-heist-after.jpg | full (before/after slider) | The Cookie Heist | A short student 3D film | Photoshop, Maya | 2025 | Grey 3D layout / painted living room on Christmas night |
+| 6 | The Cookie Heist | cookie-heist-squirrel.jpg | full | same as above | same as above | same as above | same as above | A round squirrel pushing a giant cookie across a warm, lamp-lit living room |
+| 7 | The Cookie Heist | cookie-heist-tree.jpg | half | same as above | same as above | same as above | same as above | Close view of presents under the Christmas tree beside the fireplace |
+| 8 | The Cookie Heist | cookie-heist-night.jpg | half | same as above | same as above | same as above | same as above | A snowy village at night in deep blues, with warm orange light in the windows |
+| 9 | Salty Water | salty-water-road.jpg | full | Salty Water | Backgrounds for the film | Procreate | 2026 | A winding road over red hills down to a pale sea, with power lines in the foreground |
+| 10 | Salty Water | salty-water-rocks.jpg | half | same as above | same as above | same as above | same as above | Tall pale rock pillars rising around a clearing under a red ridge |
+| 11 | Salty Water | salty-water-plain.jpg | half | same as above | same as above | same as above | same as above | Stacked rock formations across a pale plain, with red mountains behind |
+| 12 | Salty Water | salty-water-coast.jpg | full | same as above | same as above | same as above | same as above | A road curving through red hills toward a forested coast |
 | 13 | Child-like | child-like-meadow.jpg | full | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | A sunny green hilltop where a girl sits beside two mushroom friends and a small campfire |
 | 14 | Sketches | sketch-forest-path.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Greyscale sketch of twisted trees framing a pale clearing |
 | 15 | Sketches | sketch-looking-up.jpg | half | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | Greyscale sketch of a girl looking up at light bursting through the treetops |

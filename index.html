@@ -4,9 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- TODO: add your last name in both lines below -->
-  <title>Noga [LAST NAME] · Background Artist</title>
-  <meta name="description" content="Background art and visual development portfolio of Noga [LAST NAME], animation student at Sapir College.">
+  <title>Noga Cohen · Background Artist</title>
+  <meta name="description" content="Background art and visual development portfolio of Noga Cohen, animation student at Sapir College.">
 
   <!-- Fonts from Google: Caveat (handwritten) and Nunito (body text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +18,7 @@
 
   <!-- ===== Top bar: name + menu ===== -->
   <header class="top-bar column">
-    <a class="site-name" href="index.html">Noga [LAST NAME]</a>
+    <a class="site-name" href="index.html">Noga Cohen</a>
     <nav class="menu">
       <a href="index.html" class="current">Work</a>
       <a href="about.html">About &amp; Contact</a>
@@ -28,145 +27,270 @@
 
   <!-- ===== All artworks, grouped by project =====
        Each project = a <section> with a handwritten title, then its images.
-       class="artwork full" = full width,  class="artwork half" = half of a pair.
-       Only the first two images load straight away; the rest use loading="lazy". -->
+       Order on the page: The Cookie Heist, Unknown Chase, Salty Water, Game Art, Sketches, Child-like.
+
+       Two kinds of layout:
+         - one big image                    (Game Art, Child-like)
+         - a big image + small tiles below  (all the others)
+
+       How "big image + small tiles" works (no JavaScript):
+         1. one hidden radio button <input> per photo. The ticked one decides which photo is big.
+         2. the big photo area ("viewer-stage") holds one slide per photo (same order as the radio buttons)
+         3. the caption
+         4. the small tiles ("thumbs"): one <label> per photo (same order again). Clicking a tile ticks its
+            radio button, so that photo becomes the big one. The first tile is the photo that starts big.
+       To add a photo: add one <input>, one slide and one tile, and use the next number in the ids.
+       "--ratio" is the width / height of the big photo area (use the first photo's size).
+       class="thumbs thumbs-5" = 5 tiles in a row, "thumbs thumbs-3" = 3 tiles, plain "thumbs" = 4 tiles.
+       Only the first visible image loads straight away; the rest use loading="lazy". -->
   <main class="column">
 
-    <!-- ========== 1. Game Art ========== -->
+    <!-- ========== 1. The Cookie Heist ==========
+         First photo = the before/after slider (opens mostly painted, a little 3D layout on the left).
+         Tiles: the slider's painting, squirrel, tree, night, + a placeholder for the film. -->
+    <section class="project">
+      <h2 class="project-title">The Cookie Heist</h2>
+      <div class="gallery">
+        <figure class="artwork full viewer" style="--ratio: 2381 / 1080">
+          <input class="viewer-radio" type="radio" name="cookie" id="cookie-1" checked>
+          <input class="viewer-radio" type="radio" name="cookie" id="cookie-2">
+          <input class="viewer-radio" type="radio" name="cookie" id="cookie-3">
+          <input class="viewer-radio" type="radio" name="cookie" id="cookie-4">
+
+          <div class="viewer-stage">
+
+            <!-- Photo 1: before / after slider. Drag the divider to compare the 3D layout with the painting.
+                 "--pos" is where the divider starts: 15% = mostly painted, a little 3D layout.
+                 (Change 15% here, and value="15" on the slider below, to start somewhere else.) -->
+            <div class="viewer-slide">
+              <div class="compare" style="--pos: 15%">
+                <img src="images/cookie-heist-after.jpg" width="2381" height="1080"
+                     alt="Painted living room on Christmas night: a decorated tree, glowing fireplace, armchair and presents">
+                <img class="compare-before" src="images/cookie-heist-before.jpg" width="2381" height="1080"
+                     alt="The same living room as an untextured grey 3D layout">
+                <span class="compare-label compare-label-before" aria-hidden="true">3D layout</span>
+                <span class="compare-label compare-label-after" aria-hidden="true">painted</span>
+                <span class="compare-line" aria-hidden="true"></span>
+                <input class="compare-slider" type="range" min="0" max="100" value="15"
+                       aria-label="Drag to compare the 3D layout with the final painting">
+              </div>
+            </div>
+
+            <div class="viewer-slide">
+              <img src="images/cookie-heist-squirrel.jpg" width="2400" height="1194" loading="lazy"
+                   alt="A round squirrel pushing a giant cookie across a warm, lamp-lit living room">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/cookie-heist-tree.jpg" width="1600" height="902" loading="lazy"
+                   alt="Close view of presents under the Christmas tree beside the fireplace">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/cookie-heist-night.jpg" width="1600" height="900" loading="lazy"
+                   alt="A snowy village at night in deep blues, with warm orange light in the windows">
+            </div>
+          </div>
+
+          <figcaption><strong>The Cookie Heist</strong> · A short student 3D film · Photoshop, Maya · 2025</figcaption>
+
+          <div class="thumbs thumbs-5">
+            <label class="thumb" for="cookie-1">
+              <img src="images/cookie-heist-after.jpg" width="2381" height="1080" loading="lazy"
+                   alt="Painted living room on Christmas night (with the 3D layout slider)">
+            </label>
+            <label class="thumb" for="cookie-2">
+              <img src="images/cookie-heist-squirrel.jpg" width="2400" height="1194" loading="lazy"
+                   alt="A round squirrel pushing a giant cookie across a warm, lamp-lit living room">
+            </label>
+            <label class="thumb" for="cookie-3">
+              <img src="images/cookie-heist-tree.jpg" width="1600" height="902" loading="lazy"
+                   alt="Close view of presents under the Christmas tree beside the fireplace">
+            </label>
+            <label class="thumb" for="cookie-4">
+              <img src="images/cookie-heist-night.jpg" width="1600" height="900" loading="lazy"
+                   alt="A snowy village at night in deep blues, with warm orange light in the windows">
+            </label>
+            <!-- PLACEHOLDER for the film. When the YouTube link is ready, replace this <div> with:
+                 <a class="thumb-placeholder" href="YOUR-YOUTUBE-LINK" target="_blank" rel="noopener">▶ Watch the film</a> -->
+            <div class="thumb-placeholder">The film<br>coming soon</div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== 2. Unknown Chase (the film's Hebrew name is in the caption) ========== -->
+    <section class="project">
+      <h2 class="project-title">Unknown Chase</h2>
+      <div class="gallery">
+        <figure class="artwork full viewer" style="--ratio: 1920 / 1080">
+          <input class="viewer-radio" type="radio" name="chase" id="chase-1" checked>
+          <input class="viewer-radio" type="radio" name="chase" id="chase-2">
+          <input class="viewer-radio" type="radio" name="chase" id="chase-3">
+
+          <div class="viewer-stage">
+            <div class="viewer-slide">
+              <img src="images/merdaf-workshop.jpg" width="1920" height="1080" loading="lazy"
+                   alt="A dim, cluttered workshop with a tool wall, a desk lamp and an old fridge covered in notes">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/merdaf-doorway.jpg" width="1600" height="900" loading="lazy"
+                   alt="A dark storage room seen past a half-open door, lit by a single fluorescent tube">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/merdaf-workbench.jpg" width="1600" height="900" loading="lazy"
+                   alt="A shadowy corner of the workshop with a fridge covered in notes and a ladder">
+            </div>
+          </div>
+
+          <figcaption><strong>Background for the short film <span lang="he">מרדף לא ידוע</span></strong> · Procreate · 2026</figcaption>
+
+          <div class="thumbs thumbs-3">
+            <label class="thumb" for="chase-1">
+              <img src="images/merdaf-workshop.jpg" width="1920" height="1080" loading="lazy"
+                   alt="A dim, cluttered workshop with a tool wall, a desk lamp and an old fridge covered in notes">
+            </label>
+            <label class="thumb" for="chase-2">
+              <img src="images/merdaf-doorway.jpg" width="1600" height="900" loading="lazy"
+                   alt="A dark storage room seen past a half-open door, lit by a single fluorescent tube">
+            </label>
+            <label class="thumb" for="chase-3">
+              <img src="images/merdaf-workbench.jpg" width="1600" height="900" loading="lazy"
+                   alt="A shadowy corner of the workshop with a fridge covered in notes and a ladder">
+            </label>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== 3. Salty Water ==========
+         Tiles: road, rocks, plain, coast + a placeholder for an image still to come. -->
+    <section class="project">
+      <h2 class="project-title">Salty Water</h2>
+      <div class="gallery">
+        <figure class="artwork full viewer" style="--ratio: 2400 / 1285">
+          <input class="viewer-radio" type="radio" name="salty" id="salty-1" checked>
+          <input class="viewer-radio" type="radio" name="salty" id="salty-2">
+          <input class="viewer-radio" type="radio" name="salty" id="salty-3">
+          <input class="viewer-radio" type="radio" name="salty" id="salty-4">
+
+          <div class="viewer-stage">
+            <div class="viewer-slide">
+              <img src="images/salty-water-road.jpg" width="2400" height="1285" loading="lazy"
+                   alt="A winding road over red hills down to a pale sea, with power lines in the foreground">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/salty-water-rocks.jpg" width="1600" height="857" loading="lazy"
+                   alt="Tall pale rock pillars rising around a clearing under a red ridge">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/salty-water-plain.jpg" width="1600" height="857" loading="lazy"
+                   alt="Stacked rock formations across a pale plain, with red mountains behind">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/salty-water-coast.jpg" width="2400" height="1285" loading="lazy"
+                   alt="A road curving through red hills toward a forested coast">
+            </div>
+          </div>
+
+          <figcaption><strong>Salty Water</strong> · Backgrounds for the film · Procreate · 2026</figcaption>
+
+          <div class="thumbs thumbs-5">
+            <label class="thumb" for="salty-1">
+              <img src="images/salty-water-road.jpg" width="2400" height="1285" loading="lazy"
+                   alt="A winding road over red hills down to a pale sea, with power lines in the foreground">
+            </label>
+            <label class="thumb" for="salty-2">
+              <img src="images/salty-water-rocks.jpg" width="1600" height="857" loading="lazy"
+                   alt="Tall pale rock pillars rising around a clearing under a red ridge">
+            </label>
+            <label class="thumb" for="salty-3">
+              <img src="images/salty-water-plain.jpg" width="1600" height="857" loading="lazy"
+                   alt="Stacked rock formations across a pale plain, with red mountains behind">
+            </label>
+            <label class="thumb" for="salty-4">
+              <img src="images/salty-water-coast.jpg" width="2400" height="1285" loading="lazy"
+                   alt="A road curving through red hills toward a forested coast">
+            </label>
+            <!-- PLACEHOLDER for the new image. To add it: replace this <div> with a <label class="thumb"> like the
+                 ones above (with id "salty-5"), then add a matching <input> and slide. Also add one more
+                 line to the CSS "up to 4 photos" lists in css/style.css. -->
+            <div class="thumb-placeholder">Another image<br>coming soon</div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== 4. Game Art ========== -->
     <section class="project">
       <h2 class="project-title">Game Art</h2>
       <div class="gallery">
         <figure class="artwork full">
-          <img src="images/gameart-stone-doors.jpg" width="1079" height="622"
+          <img src="images/gameart-stone-doors.jpg" width="1079" height="622" loading="lazy"
                alt="Tall carved stone doors with glowing blue gems, framed by two ornate pillars">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+          <figcaption><strong>astrokensis</strong> · Background for a game · Procreate · 2026</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- ========== 2. מרדף לא ידוע ========== -->
+    <!-- ========== 5. Sketches: 4 tiles ========== -->
     <section class="project">
-      <h2 class="project-title" lang="he">מרדף לא ידוע</h2>
+      <h2 class="project-title">Sketches</h2>
       <div class="gallery">
-        <figure class="artwork full">
-          <img src="images/merdaf-workshop.jpg" width="1920" height="1080"
-               alt="A dim, cluttered workshop with a tool wall, a desk lamp and an old fridge covered in notes">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/merdaf-doorway.jpg" width="1600" height="900" loading="lazy"
-               alt="A dark storage room seen past a half-open door, lit by a single fluorescent tube">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/merdaf-workbench.jpg" width="1600" height="900" loading="lazy"
-               alt="A shadowy corner of the workshop with a fridge covered in notes and a ladder">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-      </div>
-    </section>
+        <figure class="artwork full viewer" style="--ratio: 1600 / 900">
+          <input class="viewer-radio" type="radio" name="sketch" id="sketch-1" checked>
+          <input class="viewer-radio" type="radio" name="sketch" id="sketch-2">
+          <input class="viewer-radio" type="radio" name="sketch" id="sketch-3">
+          <input class="viewer-radio" type="radio" name="sketch" id="sketch-4">
 
-    <!-- ========== 3. The Cookie Heist ========== -->
-    <section class="project">
-      <h2 class="project-title">The Cookie Heist</h2>
-      <div class="gallery">
-
-        <!-- Before / after slider: drag the divider to compare the 3D layout with the painting.
-             "--pos" is where the divider starts (50% = the middle). -->
-        <figure class="artwork full">
-          <div class="compare" style="--pos: 50%">
-            <img src="images/cookie-heist-after.jpg" width="2381" height="1080" loading="lazy"
-                 alt="Painted living room on Christmas night: a decorated tree, glowing fireplace, armchair and presents">
-            <img class="compare-before" src="images/cookie-heist-before.jpg" width="2381" height="1080" loading="lazy"
-                 alt="The same living room as an untextured grey 3D layout">
-            <span class="compare-label compare-label-before" aria-hidden="true">3D layout</span>
-            <span class="compare-label compare-label-after" aria-hidden="true">painted</span>
-            <span class="compare-line" aria-hidden="true"></span>
-            <input class="compare-slider" type="range" min="0" max="100" value="50"
-                   aria-label="Drag to compare the 3D layout with the final painting">
+          <div class="viewer-stage">
+            <div class="viewer-slide">
+              <img src="images/sketch-forest-path.jpg" width="1600" height="900" loading="lazy"
+                   alt="Greyscale sketch of twisted trees framing a pale clearing">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/sketch-looking-up.jpg" width="1600" height="900" loading="lazy"
+                   alt="Greyscale sketch of a girl looking up at light bursting through the treetops">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/sketch-chase.jpg" width="1600" height="900" loading="lazy"
+                   alt="Greyscale sketch of a small figure running from a large creature through a dark forest">
+            </div>
+            <div class="viewer-slide">
+              <img src="images/sketch-underwater.jpg" width="1600" height="900" loading="lazy"
+                   alt="Greyscale sketch of an underwater scene with bubbles and light filtering down">
+            </div>
           </div>
-          <figcaption><strong>[Title]</strong> · 3D layout → painted background · [software] · [year]</figcaption>
-        </figure>
 
-        <figure class="artwork full">
-          <img src="images/cookie-heist-squirrel.jpg" width="2400" height="1194" loading="lazy"
-               alt="A round squirrel pushing a giant cookie across a warm, lamp-lit living room">
           <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/cookie-heist-tree.jpg" width="1600" height="902" loading="lazy"
-               alt="Close view of presents under the Christmas tree beside the fireplace">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/cookie-heist-night.jpg" width="1600" height="900" loading="lazy"
-               alt="A snowy village at night in deep blues, with warm orange light in the windows">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
+
+          <div class="thumbs">
+            <label class="thumb" for="sketch-1">
+              <img src="images/sketch-forest-path.jpg" width="1600" height="900" loading="lazy"
+                   alt="Greyscale sketch of twisted trees framing a pale clearing">
+            </label>
+            <label class="thumb" for="sketch-2">
+              <img src="images/sketch-looking-up.jpg" width="1600" height="900" loading="lazy"
+                   alt="Greyscale sketch of a girl looking up at light bursting through the treetops">
+            </label>
+            <label class="thumb" for="sketch-3">
+              <img src="images/sketch-chase.jpg" width="1600" height="900" loading="lazy"
+                   alt="Greyscale sketch of a small figure running from a large creature through a dark forest">
+            </label>
+            <label class="thumb" for="sketch-4">
+              <img src="images/sketch-underwater.jpg" width="1600" height="900" loading="lazy"
+                   alt="Greyscale sketch of an underwater scene with bubbles and light filtering down">
+            </label>
+          </div>
         </figure>
       </div>
     </section>
 
-    <!-- ========== 4. Salty Water ========== -->
-    <section class="project">
-      <h2 class="project-title">Salty Water</h2>
-      <div class="gallery">
-        <figure class="artwork full">
-          <img src="images/salty-water-road.jpg" width="2400" height="1285" loading="lazy"
-               alt="A winding road over red hills down to a pale sea, with power lines in the foreground">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/salty-water-rocks.jpg" width="1600" height="857" loading="lazy"
-               alt="Tall pale rock pillars rising around a clearing under a red ridge">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/salty-water-plain.jpg" width="1600" height="857" loading="lazy"
-               alt="Stacked rock formations across a pale plain, with red mountains behind">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork full">
-          <img src="images/salty-water-coast.jpg" width="2400" height="1285" loading="lazy"
-               alt="A road curving through red hills toward a forested coast">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ========== 5. Child-like ========== -->
+    <!-- ========== 6. Child-like (last) ========== -->
     <section class="project">
       <h2 class="project-title">Child-like</h2>
       <div class="gallery">
         <figure class="artwork full">
           <img src="images/child-like-meadow.jpg" width="2400" height="1350" loading="lazy"
                alt="A sunny green hilltop where a girl sits beside two mushroom friends and a small campfire">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ========== 6. Sketches ========== -->
-    <section class="project">
-      <h2 class="project-title">Sketches</h2>
-      <div class="gallery">
-        <figure class="artwork half">
-          <img src="images/sketch-forest-path.jpg" width="1600" height="900" loading="lazy"
-               alt="Greyscale sketch of twisted trees framing a pale clearing">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/sketch-looking-up.jpg" width="1600" height="900" loading="lazy"
-               alt="Greyscale sketch of a girl looking up at light bursting through the treetops">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/sketch-chase.jpg" width="1600" height="900" loading="lazy"
-               alt="Greyscale sketch of a small figure running from a large creature through a dark forest">
-          <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
-        </figure>
-        <figure class="artwork half">
-          <img src="images/sketch-underwater.jpg" width="1600" height="900" loading="lazy"
-               alt="Greyscale sketch of an underwater scene with bubbles and light filtering down">
           <figcaption><strong>[Title]</strong> · [context] · [software] · [year]</figcaption>
         </figure>
       </div>

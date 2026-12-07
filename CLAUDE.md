@@ -51,7 +51,7 @@ If something you want to do isn't covered there, ask me first.
 - **Done:** page structure, design, all 18 web images on the home page grouped by project, before/after slider, alt text drafted.
 - **Still to do:**
   - caption details for every image (all `[Title] · [context] · [software] · [year]` placeholders)
-  - my last name, and my Instagram / ArtStation / LinkedIn / Showreel links (currently `#`)
+  - my Instagram / ArtStation / LinkedIn / Showreel links (currently `#`). *(Last name Cohen: done.)*
   - bio details on `about.html` (the parts in square brackets)
   - font for the Hebrew project title (options: Amatic SC, Karantina, or plain system font)
   - CV as a downloadable PDF (probably required by my teachers)
